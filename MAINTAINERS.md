@@ -8,7 +8,6 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | -------------------- | --------------------------------------------- | ----------- |
 | Harsha Vamsi Kalluri | [harshavamsi](https://github.com/harshavamsi) | Amazon      |
 | Thomas Farr          | [Xtansia](https://github.com/Xtansia)         | Amazon      |
-| Vacha Shah           | [VachaShah](https://github.com/VachaShah)     | Amazon      |
 
 ## Emeritus
 
@@ -18,3 +17,4 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Jack Mazanec            | [jmazanec15](https://github.com/jmazanec15) | Amazon      |
 | Vamshi Vijay Nakkirtha  | [vamshin](https://github.com/vamshin)       | Amazon      |
 | Vijayan Balasubramanian | [VijayanB](https://github.com/VijayanB)     | Amazon      |
+| Vacha Shah | [VachaShah](https://github.com/VachaShah) | Amazon |
